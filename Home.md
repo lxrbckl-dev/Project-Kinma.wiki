@@ -2,6 +2,7 @@
 ```bash
 sudo docker-compose -f docker-compose.yaml pull
 ```
+*`These commands are most effectively ran using a sudo cron job.`*
 
 ---
 
