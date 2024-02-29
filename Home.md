@@ -1,6 +1,6 @@
 ### `Docker Compose`
 ```yaml
-# kinma.yaml
+# kinma.yaml #
 
 version: '3.8'
 
