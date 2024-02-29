@@ -3,7 +3,7 @@
 #!/bin/bash
 
 
-externalDataMount="/dev/sdb1";
+externalDataMount=;
 
 reposPath="/data/repos";
 channelsPath="/data/channels";
