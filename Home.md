@@ -1,3 +1,10 @@
+### `Deployment`
+```bash
+sudo docker-compose -f docker-compose.yaml pull
+```
+
+---
+
 ### `Docker Compose`
 ```yaml
 # kinma.yaml #
@@ -25,9 +32,6 @@ services:
       - channelsFilePath=
     volumes:
       - /path/on/HOST:/path/in/CONTAINER
-```
-```
-sudo docker-compose -f kinma.yaml up
 ```
 *`insert`*
 
