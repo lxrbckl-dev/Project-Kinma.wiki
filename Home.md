@@ -1,6 +1,7 @@
 ### `Deployment`
 ```bash
 sudo docker-compose -f docker-compose.yaml pull
+sudo docker-compose -f docker-compose.yaml up
 ```
 *`insert`*
 
