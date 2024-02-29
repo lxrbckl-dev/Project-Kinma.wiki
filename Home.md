@@ -21,6 +21,9 @@ services:
       - settingFilePath=
       - channelsFilePath=
 ```
+```bash
+
+```
 *`insert`*
 
 ---
