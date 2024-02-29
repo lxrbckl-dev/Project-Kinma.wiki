@@ -4,6 +4,7 @@ version: '3.8'
 
 services:
   kinma:
+    restart: always
     image: lxrbckl/project-kinma:latest
     environment:
       - tokenDiscord=
@@ -20,7 +21,6 @@ services:
       - reposFilePath=
       - settingFilePath=
       - channelsFilePath=
-    restart: always
     volumes:
       - /path/on/HOST:/path/in/CONTAINER
 ```
