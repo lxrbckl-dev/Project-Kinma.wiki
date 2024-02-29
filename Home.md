@@ -7,8 +7,6 @@ sudo docker-compose -f docker-compose.yaml pull
 
 ### `Docker Compose`
 ```yaml
-# kinma.yaml #
-
 version: '3.8'
 
 services:
@@ -33,7 +31,7 @@ services:
     volumes:
       - /path/on/HOST:/path/in/CONTAINER
 ```
-*`insert`*
+*`We assume you name the file docker-compose.yaml.`*
 
 ---
 
