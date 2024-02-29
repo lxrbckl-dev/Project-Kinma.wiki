@@ -20,6 +20,7 @@ services:
       - reposFilePath=
       - settingFilePath=
       - channelsFilePath=
+    restart: always
     volumes:
       - /path/on/HOST:/path/in/CONTAINER
 ```
