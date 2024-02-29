@@ -7,7 +7,7 @@ externalDataMount="/dev/sdb1";
 
 reposPath="/data/repos";
 channelsPath="/data/channels";
-projectPath="/home/highlander/Kinma";
+projectPath=;
 
 
 # check if mount needed #
