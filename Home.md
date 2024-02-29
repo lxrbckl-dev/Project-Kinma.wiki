@@ -4,7 +4,7 @@ version: '3.8'
 
 services:
   heimir:
-    image: lxrbckl/project-heimir:latest
+    image: lxrbckl/project-kinma:latest
     environment:
       - tokenDiscord=
       - tokenOctokit=
@@ -20,6 +20,8 @@ services:
       - reposFilePath=
       - settingFilePath=
       - channelsFilePath=
+    volumes:
+      - /path/on/HOST:/path/in/CONTAINER
 ```
 ```bash
 
