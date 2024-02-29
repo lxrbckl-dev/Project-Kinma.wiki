@@ -3,7 +3,7 @@
 version: '3.8'
 
 services:
-  heimir:
+  kinma:
     image: lxrbckl/project-kinma:latest
     environment:
       - tokenDiscord=
