@@ -2,7 +2,7 @@
 ```bash
 sudo docker-compose -f docker-compose.yaml pull
 ```
-*`These commands are most effective using crontab.`*
+*`insert`*
 
 ---
 
