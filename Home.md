@@ -1,7 +1,34 @@
-### `Deployment`
+### `Boot Script`
 ```bash
-sudo docker-compose -f docker-compose.yaml pull
-sudo docker-compose -f docker-compose.yaml up
+#!/bin/bash
+
+
+externalDataMount="/dev/sdb1";
+
+reposPath="/data/repos";
+channelsPath="/data/channels";
+projectPath="/home/highlander/Kinma";
+
+
+# check if mount needed #
+if [ -n "$externalDataMount" ]; then
+
+  sudo mount $externalDataMount $projectPath/data;
+
+fi
+
+
+# if fresh installation #
+if [ ! -d "$projectPath$reposPath" ]; then
+
+  sudo mkdir $projectPath$reposPath;
+  sudo mkdir $projectPath$channelsPath;
+
+fi
+
+
+sudo docker-compose -f $projectPath/docker-compose.yaml pull
+sudo docker-compose -f $projectPath/docker-compose.yaml up
 ```
 *`insert`*
 
