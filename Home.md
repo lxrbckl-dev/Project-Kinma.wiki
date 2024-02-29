@@ -1,6 +1,7 @@
 ### `Docker Compose`
-#### `kinma.yaml`
 ```yaml
+# kinma.yaml
+
 version: '3.8'
 
 services:
@@ -25,8 +26,8 @@ services:
     volumes:
       - /path/on/HOST:/path/in/CONTAINER
 ```
-```bash
-
+```
+docker compose -f kinma.yaml up
 ```
 *`insert`*
 
