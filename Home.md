@@ -1,9 +1,3 @@
-### `Boot Script`
-```bash
-
-
-```
-*`Docker Compose file is required.`
 ### `Docker Compose`
 ```yaml
 version: '3.8'
