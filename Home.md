@@ -27,7 +27,7 @@ services:
       - /path/on/HOST:/path/in/CONTAINER
 ```
 ```
-sudo docker compose -f kinma.yaml up
+sudo docker-compose -f kinma.yaml up
 ```
 *`insert`*
 
