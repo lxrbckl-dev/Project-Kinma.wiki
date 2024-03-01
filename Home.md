@@ -27,8 +27,8 @@ if [ ! -d "$projectPath$reposPath" ]; then
 fi
 
 
-sudo docker-compose -f $projectPath/docker-compose.yaml pull
-sudo docker-compose -f $projectPath/docker-compose.yaml up
+sudo docker-compose -f $projectPath/docker-compose.yaml pull;
+sudo docker-compose -f $projectPath/docker-compose.yaml up;
 ```
 *`insert`*
 
