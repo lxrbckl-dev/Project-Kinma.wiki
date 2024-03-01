@@ -40,7 +40,7 @@ version: '3.8'
 
 services:
   kinma:
-    restart: always
+    restart: "no"
     image: lxrbckl/project-kinma:latest
     environment:
       - tokenDiscord=
