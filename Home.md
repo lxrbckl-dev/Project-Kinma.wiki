@@ -10,7 +10,7 @@ channelsPath="/data/channels";
 projectPath=;
 
 
-# check if mount needed #
+# check if external data #
 if [ -n "$externalDataMount" ]; then
 
   sudo mount $externalDataMount $projectPath/data;
