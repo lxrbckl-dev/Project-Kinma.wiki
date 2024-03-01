@@ -58,7 +58,7 @@ services:
       - settingFilePath=
       - channelsFilePath=
     volumes:
-      - /path/on/HOST:/path/in/CONTAINER
+      - /path/on/HOST:/app/data
 ```
 *`We assume you name the file docker-compose.yaml.`*
 
