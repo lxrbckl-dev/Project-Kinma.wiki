@@ -1,5 +1,10 @@
-### `Boot Script`
-```bash
+## Boot Script
+
+*`boot.sh`*
+
+`variable` **`required?`** `variable purpose`
+```sh
+
 #!/bin/bash
 
 
@@ -29,13 +34,18 @@ fi
 
 sudo docker-compose -f $projectPath/docker-compose.yaml pull;
 sudo docker-compose -f $projectPath/docker-compose.yaml up;
+
 ```
-*`insert`*
 
 ---
 
-### `Docker Compose`
-```yaml
+## Docker Compose
+
+*`docker-compose.yml`*
+
+`variable` **`required?`** `variable purpose`
+```yml
+
 version: '3.8'
 
 services:
@@ -59,9 +69,12 @@ services:
       - channelsFilePath=
     volumes:
       - /path/on/HOST:/app/data
+
 ```
-*`We assume you name the file docker-compose.yaml.`*
 
 ---
 
-### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-kinma/general)
+## Resources
+[`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-kinma/general)
+
+---
