@@ -2,7 +2,7 @@
 
 *`boot.sh`*
 
-`variable` **`required?`** `variable purpose`
+> `variable` **`required?`** `variable purpose`
 ```sh
 
 #!/bin/bash
@@ -43,7 +43,7 @@ sudo docker-compose -f $projectPath/docker-compose.yaml up;
 
 *`docker-compose.yml`*
 
-`variable` **`required?`** `variable purpose`
+> `variable` **`required?`** `variable purpose`
 ```yml
 
 version: '3.8'
