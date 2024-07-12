@@ -1,9 +1,8 @@
-# Project Title
-<p align="justify">
-Insert Here
-</p>
+# Project Kinma
+> Create daily backups of your GitHub projects to a backup device.
 
 ---
+
 ### Why it's discontinued?
 <p align="justify">
 Insert Here
