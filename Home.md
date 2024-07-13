@@ -1,5 +1,5 @@
 # Project Kinma
-> Create daily backups of your GitHub projects to a backup device.
+> Create scheduled backups of all your GitHub repositories to a local directory.
 
 ---
 
