@@ -69,7 +69,6 @@ services:
       - channelsFilePath=
     volumes:
       - /path/on/HOST:/app/data
-
 ```
 
 ---
